@@ -8,6 +8,9 @@ Each step there is mainly focused on one specific aspect and easy to follow.
 And every step has a "Show me"-Button to guide you to current svelte-solution.
 Did we mention code is editable?
 
+**How long do I need learning the basics?**
+5-10 minutes to get up and running. Maybe 1.5 hours to go through the entire [tutorial](https://svelte.dev/tutorial/basics)?
+
 **svelte.dev is down?**
 See [this tweet](https://mobile.twitter.com/tomkersten/status/1120709813313449984) and [what you can do](https://superuser.com/questions/1413402/i-cant-visit-websites-that-have-dev-domain)
 
