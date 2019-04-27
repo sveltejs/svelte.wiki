@@ -29,11 +29,13 @@ We bikeshedded that a lot — tried reactive:, compute:, autorun: and so on. but
 
 You can use any router lib you want. A lot of people use [page.js](https://github.com/EmilTholin/svelte-routing), there's [svelte-routing](https://github.com/EmilTholin/svelte-routing) which is a declarative HTML approach. There's another [svelte-router](https://github.com/jikkai/svelte-router) lib too, with same approach iirc. Or there's [navaid](https://github.com/lukeed/navaid), which is very similar to page.js.
 
-### Is Svelte-v2 still provided?
-
-
 ### How can I update my Svelte-v2 Components?
 
+svelte-upgrade isn't fully working for v2->v3 yet, [but it's close](https://github.com/sveltejs/svelte-upgrade/pull/12)
+
+### Is Svelte-v2 still provided?
+
+It's still used in production at lots of places, but new features aren't being added to it.
 
 ### Where are the Svelte-v2 Docs?
 
