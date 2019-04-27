@@ -43,26 +43,3 @@ npx degit sveltejs/sapper-template#webpack-v3
 ```
 
 **Why isn't HMR working?**
-
----
-
-Hey all,
-reading throught the channels at discord and recognizing a flood of new users there, I recognize the same questions asked over and over again.
-
-I tried to collect some of them, and tried to answer with what I found.
-The unanswered ones should IMO be answered by members more capable  ;D
-
-Maybe it's the easiest way to put it in the Wiki and refer to that?
-Would we like to have it in the site?
-Are sapper questions integrated for now?
-
-In any case it would help to answer most frequent stuff.
-Discord pinning, searching or scrolling is a real mess.
-
-Just a thought.
-
-PS: If things get messy we can do:
-<details>
-  <summary>Why was the label $: chosen?</summary>
-  <p>We bikeshedded that a lot — tried reactive:, compute:, autorun: and so on. but we had a vote and $: won by a signficant margin — it's easy to type, visually distinctive (easier to spot), has a 'watch out, something weird is about to happen' feeling about it, and $ is already being used with stores to signify reactivity. so it all kind of gelled. also the $ kind of looks like an 'S' for 'Svelte'... as for the auto-declarations, we didn't have that initially but it just became very grating to have to 'declare' reactive declarations in two places.</p>
-</details>
