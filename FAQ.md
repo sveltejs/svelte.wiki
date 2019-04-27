@@ -1,6 +1,4 @@
-# FAQ
-
-### SVELTE
+## SVELTE
 
 **I'm new to svelte. Where should I start?**  
 We think the best way to get started is playing through the interactive [Tutorial](https://svelte.dev/tutorial/basics). Each step there is mainly focused on one specific aspect and easy to follow.
@@ -33,7 +31,7 @@ You can use any router lib you want. A lot of people use [page.js](https://githu
 
 ---
 
-### SAPPER
+## SAPPER
 
 **Sapper seems to be outdated? Does it support Svelte v3?**  
 There are rollup-v3 and webpack-v3 branches in the sapper template which use Svelte 3 and the latest alpha version of Sapper. But there are still rough edges and the Sapper documentation's not been updated yet for the changes. High priority on our list.
