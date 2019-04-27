@@ -43,4 +43,4 @@ npx degit sveltejs/sapper-template#webpack-v3
 ```
 
 **Why isn't HMR working?**  
-Track progress in #2377
+Track progress in [#2377](https://github.com/sveltejs/svelte/issues/2377)
