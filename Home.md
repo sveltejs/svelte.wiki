@@ -1,1 +1,1 @@
-Welcome to the svelte wiki!
+Check out the [[FAQ]].
