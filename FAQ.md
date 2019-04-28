@@ -24,6 +24,12 @@ We bikeshedded that a lot — tried reactive:, compute:, autorun: and so on. but
 
 ### Is there ui component library like material, vuetify or ……. framework for svelte?
 
+### How about unit testing Svelte apps?
+
+We don't have a good answer to this yet but it is a priority, there are a few approaches that people take when testing but it generally involves compiling the component and mounting it to something and then performing the tests.
+You essentially need to create a bundle for each component you're testing (since svelte is a compiler and not a normal library) and then mount them. Either you would mount to a JSDOM instance or you can use puppeteer if you need a real browser.
+Or you can use a tool like cypress. There is an example of this in the sapper templates.
+
 
 ### Is there a routing solution?
 
