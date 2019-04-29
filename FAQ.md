@@ -22,6 +22,15 @@ We have no TS support **yet** but it's very much planned - v3 was partly about l
 
 We bikeshedded that a lot — tried reactive:, compute:, autorun: and so on. but we had a vote and $: won by a signficant margin — it's easy to type, visually distinctive (easier to spot), has a 'watch out, something weird is about to happen' feeling about it, and $ is already being used with stores to signify reactivity. so it all kind of gelled. also the $ kind of looks like an 'S' for 'Svelte'... as for the auto-declarations, we didn't have that initially but it just became very grating to have to 'declare' reactive declarations in two places
 
+### Got it, but does it scale?
+
+answer from [#2546](https://github.com/sveltejs/svelte/issues/2546)
+- Theoretically, yes there is an inflection point. Where that inflection point is is the only thing that really matters. In practice, you're unlikely to hit that inflection point on any given page of your app, as long as you're using code-splitting (which Sapper gives you OOTB)
+- The incremental cost of Svelte components isn't that high. The code is designed to be readable, but also to minify really well, and it makes use of a shared internal library
+- The initial bundle size is the one that really matters. If subsequent bundles are slightly chunkier than they need to be, it's not the end of the world — because by that point we have service workers and preloading and so on
+- The beauty of the compiler-centric approach is that we can vary the target output. An example is generating string-concat code for SSR. If it ever became a real problem, we could investigate approaches like Glimmer's, where we generate bytecode instead of raw JS. We could even have different approaches within a single app — imperative JS for a fast initial load, then load the VM and use bytecode for subsequent navigations
+- Bundle size is only one facet of the Svelte experience
+
 ### Is there ui component library like material, vuetify or ……. framework for svelte?
 
 ### How about unit testing Svelte apps?
