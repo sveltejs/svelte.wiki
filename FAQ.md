@@ -16,7 +16,7 @@ See [this tweet](https://mobile.twitter.com/tomkersten/status/112070981331344998
 
 ### When will Typescript-Support going to happen?
 
-We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.
+We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.  You can track progress in [#1639](https://github.com/sveltejs/svelte/issues/1639).
 
 ### Why was the label $: chosen?
 
