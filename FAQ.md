@@ -31,7 +31,9 @@ answer from [#2546](https://github.com/sveltejs/svelte/issues/2546)
 - The beauty of the compiler-centric approach is that we can vary the target output. An example is generating string-concat code for SSR. If it ever became a real problem, we could investigate approaches like Glimmer's, where we generate bytecode instead of raw JS. We could even have different approaches within a single app — imperative JS for a fast initial load, then load the VM and use bytecode for subsequent navigations
 - Bundle size is only one facet of the Svelte experience
 
-### Is there ui component library like material, vuetify or ……. framework for svelte?
+### Is there ui component library like material, vuetify, etc framework for svelte?
+
+Not yet as far as we know.  If you make one, let us know in the chat room so we can link to it.
 
 ### How about unit testing Svelte apps?
 
