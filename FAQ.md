@@ -62,15 +62,11 @@ It's still used in production at lots of places, but new features aren't being a
 
 ## SAPPER
 
-### Sapper seems to be outdated? Does it support Svelte v3?
-
-There are rollup-v3 and webpack-v3 branches in the sapper template which use Svelte 3 and the latest alpha version of Sapper. But there are still rough edges and the Sapper documentation's not been updated yet for the changes. High priority on our list.
-
 ### How can I get started with svelte/sapper? Is there a template?
 
 ```bash
-npx degit sveltejs/sapper-template#rollup-v3
-npx degit sveltejs/sapper-template#webpack-v3
+npx degit sveltejs/sapper-template#rollup
+npx degit sveltejs/sapper-template#webpack
 ```
 
 ### Why isn't HMR working?
