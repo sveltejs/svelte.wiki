@@ -14,6 +14,17 @@ Did we mention code is editable?
 
 See [this tweet](https://mobile.twitter.com/tomkersten/status/1120709813313449984) and [what you can do](https://superuser.com/questions/1413402/i-cant-visit-websites-that-have-dev-domain)
 
+### How can I get VSCode to treat .svelte files as .html for syntax-highlighting?
+
+add the following to your vscode-setup:
+```
+{
+  "files.associations": {
+    "*.svelte": "html"
+  }
+}
+```
+
 ### What about Typescript support?
 
 We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.  You can track progress in [#1639](https://github.com/sveltejs/svelte/issues/1639).
