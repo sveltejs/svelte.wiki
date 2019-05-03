@@ -14,7 +14,7 @@ Did we mention code is editable?
 
 See [this tweet](https://mobile.twitter.com/tomkersten/status/1120709813313449984) and [what you can do](https://superuser.com/questions/1413402/i-cant-visit-websites-that-have-dev-domain)
 
-### How can I get VSCode to treat .svelte files as .html for syntax-highlighting?
+### How can I get VSCode to syntax-highlight my .svelte-files?
 
 add the following to your vscode-setup:
 ```
