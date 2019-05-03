@@ -25,6 +25,9 @@ add the following to your vscode-setup:
 }
 ```
 
+in addition you can treat github to syntax-highlight your .svelte-files by adding a `.gitattributes`-file to your repo containing:
+`*.svelte linguist-language=HTML`
+
 ### What about Typescript support?
 
 We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.  You can track progress in [#1639](https://github.com/sveltejs/svelte/issues/1639).
