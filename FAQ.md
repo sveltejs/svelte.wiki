@@ -58,7 +58,7 @@ Or you can use a tool like cypress. There is an example of this in the sapper te
 
 ### Is there a routing solution?
 
-You can use any router lib you want. A lot of people use [page.js](https://github.com/EmilTholin/svelte-routing), there's [svelte-routing](https://github.com/EmilTholin/svelte-routing) which is a declarative HTML approach. There's another [svelte-router](https://github.com/jikkai/svelte-router) lib too, with same approach iirc. Or there's [navaid](https://github.com/lukeed/navaid), which is very similar to page.js.
+You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js), there's [svelte-routing](https://github.com/EmilTholin/svelte-routing) which is a declarative HTML approach. There's another [svelte-router](https://github.com/jikkai/svelte-router) lib too, with same approach iirc. Or there's [navaid](https://github.com/lukeed/navaid), which is very similar to page.js.
 
 ### How can I update my Svelte-v2 Components?
 
