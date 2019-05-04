@@ -1,23 +1,22 @@
 ## SVELTE
 
-### I'm new to svelte. Where should I start?
+### I'm new to Svelte. Where should I start?
 
-We think the best way to get started is playing through the interactive [Tutorial](https://svelte.dev/tutorial/basics). Each step there is mainly focused on one specific aspect and easy to follow.
-And every step has a `Show me`-Button to guide you to current svelte-solution.
-Did we mention code is editable?
+We think the best way to get started is playing through the interactive [Tutorial](https://svelte.dev/tutorial). Each step there is mainly focused on one specific aspect and is easy to follow. You'll be editing and running real Svelte components right in your browser.
 
 ### How long do I need learning the basics?
 
-5-10 minutes to get up and running. Maybe 1.5 hours to go through the entire [tutorial](https://svelte.dev/tutorial/basics).
+5-10 minutes to get up and running. Maybe 1.5 hours to go through the entire [tutorial](https://svelte.dev/tutorial).
 
 ### svelte.dev is down?
 
-See [this tweet](https://mobile.twitter.com/tomkersten/status/1120709813313449984) and [what you can do](https://superuser.com/questions/1413402/i-cant-visit-websites-that-have-dev-domain)
+See [this tweet](https://mobile.twitter.com/tomkersten/status/1120709813313449984) and [what you can do](https://superuser.com/questions/1413402/i-cant-visit-websites-that-have-dev-domain).
 
-### How can I get VSCode to syntax-highlight my .svelte-files?
+### How can I get VSCode to syntax-highlight my .svelte files?
 
-add the following to your vscode-setup:
-```
+Add the following to your VSCode `settings.json`:
+
+```json
 {
   "files.associations": {
     "*.svelte": "html"
@@ -25,21 +24,25 @@ add the following to your vscode-setup:
 }
 ```
 
-in addition you can treat github to syntax-highlight your .svelte-files by adding a `.gitattributes`-file to your repo containing:
-`*.svelte linguist-language=HTML`
+In addition, you can tell GitHub to syntax highlight your .svelte files as HTML by adding a `.gitattributes`-file to your repo containing:
+
+```
+*.svelte linguist-language=HTML
+```
 
 ### What about Typescript support?
 
 We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.  You can track progress in [#1639](https://github.com/sveltejs/svelte/issues/1639).
 
-### Why was the label $: chosen?
+### Why was the label `$:` chosen?
 
-We bikeshedded that a lot — tried reactive:, compute:, autorun: and so on. but we had a vote and $: won by a signficant margin — it's easy to type, visually distinctive (easier to spot), has a 'watch out, something weird is about to happen' feeling about it, and $ is already being used with stores to signify reactivity. so it all kind of gelled. also the $ kind of looks like an 'S' for 'Svelte'... as for the auto-declarations, we didn't have that initially but it just became very grating to have to 'declare' reactive declarations in two places
+We bikeshedded that a lot — we tried `reactive:`, `compute:`, `autorun:` and others. There was a vote and `$:` won by a significant margin — it's easy to type, visually distinctive (easier to spot), has a 'watch out, something weird is about to happen' feeling about it, and `$` is already being used with stores to signify reactivity — so it all kind of gelled. Also the $ kind of looks like an 'S' for 'Svelte'
 
 ### Got it, but does it scale?
 
-answer from [#2546](https://github.com/sveltejs/svelte/issues/2546)
-- Theoretically, yes there is an inflection point. Where that inflection point is is the only thing that really matters. In practice, you're unlikely to hit that inflection point on any given page of your app, as long as you're using code-splitting (which Sapper gives you OOTB)
+Answer from [#2546](https://github.com/sveltejs/svelte/issues/2546) — there will be a blog post about this at some point.
+
+- Theoretically, yes there is an inflection point. Where that inflection point is is the only thing that really matters. In practice, you're unlikely to hit that inflection point on any given page of your app, as long as you're using code-splitting (which Sapper gives you out-of-the-box)
 - The incremental cost of Svelte components isn't that high. The code is designed to be readable, but also to minify really well, and it makes use of a shared internal library
 - The initial bundle size is the one that really matters. If subsequent bundles are slightly chunkier than they need to be, it's not the end of the world — because by that point we have service workers and preloading and so on
 - The beauty of the compiler-centric approach is that we can vary the target output. An example is generating string-concat code for SSR. If it ever became a real problem, we could investigate approaches like Glimmer's, where we generate bytecode instead of raw JS. We could even have different approaches within a single app — imperative JS for a fast initial load, then load the VM and use bytecode for subsequent navigations
@@ -58,7 +61,7 @@ Or you can use a tool like cypress. There is an example of this in the sapper te
 
 ### Is there a routing solution?
 
-You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js), there's [svelte-routing](https://github.com/EmilTholin/svelte-routing) which is a declarative HTML approach. There's another [svelte-router](https://github.com/jikkai/svelte-router) lib too, with same approach iirc. Or there's [navaid](https://github.com/lukeed/navaid), which is very similar to page.js.
+You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js). There's also [navaid](https://github.com/lukeed/navaid), which is very similar. If you prefer a declarative HTML approach, there's [svelte-routing](https://github.com/EmilTholin/svelte-routing) and [svelte-router](https://github.com/jikkai/svelte-router).
 
 ### How can I update my Svelte-v2 Components?
 
