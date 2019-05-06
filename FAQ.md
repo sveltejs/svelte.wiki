@@ -63,6 +63,9 @@ Or you can use a tool like cypress. There is an example of this in the sapper te
 
 You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js). There's also [navaid](https://github.com/lukeed/navaid), which is very similar. If you prefer a declarative HTML approach, there's [svero](https://github.com/kazzkiq/svero).
 
+For an official solution, there's nothing that's simply a routing library. There is, however, the official [Sapper](https://sapper.svelte.dev/) framework, a Next.js-style application framework built on Svelte, which includes its own filesystem-based routing.
+
+
 ### How can I update my Svelte-v2 Components?
 
 svelte-upgrade isn't fully working for v2->v3 yet, [but it's close](https://github.com/sveltejs/svelte-upgrade/pull/12)
