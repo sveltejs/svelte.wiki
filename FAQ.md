@@ -92,3 +92,8 @@ npx degit sveltejs/sapper-template#webpack
 ### Why isn't HMR working?
 
 Track progress in [#2377](https://github.com/sveltejs/svelte/issues/2377)
+
+### Why is there a node_modules folder in the src folder of a Sapper project?
+
+Sapper builds a bespoke package for your app — it's what you get when you import @sapper/app
+putting it inside src/node_modules means a) it doesn't get nuked when you add new dependencies, but b) you can import it normally, using the node resolution algorithm
