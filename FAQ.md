@@ -4,6 +4,12 @@
 
 We think the best way to get started is playing through the interactive [Tutorial](https://svelte.dev/tutorial). Each step there is mainly focused on one specific aspect and is easy to follow. You'll be editing and running real Svelte components right in your browser.
 
+### Are there any online video courses?
+
+That we know of:
+
+- [Udemy](https://www.udemy.com/sveltejs-the-complete-guide/)
+
 ### How long do I need learning the basics?
 
 5-10 minutes to get up and running. Maybe 1.5 hours to go through the entire [tutorial](https://svelte.dev/tutorial).
