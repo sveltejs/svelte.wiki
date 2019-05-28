@@ -8,6 +8,7 @@ We think the best way to get started is playing through the interactive [Tutoria
 
 That we know of:
 
+- [Egghead](https://egghead.io/playlists/getting-started-with-svelte-3-05a8541a)
 - [Udemy](https://www.udemy.com/sveltejs-the-complete-guide/)
 
 ### How long do I need learning the basics?
