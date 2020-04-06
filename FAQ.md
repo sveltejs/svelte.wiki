@@ -41,7 +41,7 @@ There will be a blog post about this eventually, but in the meantime, check out 
 
 ### Is there UI component library?
 
-Not yet as far as we know. If you make one, let us know in chat so we can add it here!
+There are several UI component libraries. Find them under in the [code section](https://svelte-community.netlify.com/code) of the Svelte Community website.
 
 ### How do I do testing Svelte apps?
 
@@ -50,7 +50,9 @@ You essentially need to create a bundle for each component you're testing (since
 
 ### Is there a router?
 
-You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js). There's also [navaid](https://github.com/lukeed/navaid), which is very similar. If you prefer a declarative HTML approach, there's [svero](https://github.com/kazzkiq/svero) and [svelte-routing](https://github.com/EmilTholin/svelte-routing).
+You can use any router lib you want. A lot of people use [page.js](https://github.com/visionmedia/page.js). There's also [navaid](https://github.com/lukeed/navaid), which is very similar.
+
+If you prefer a declarative HTML approach, there's [svelte-routing](https://github.com/EmilTholin/svelte-routing).
 
 If you need hash-based routing on the client side, check out [svelte-spa-router](https://github.com/ItalyPaleAle/svelte-spa-router), or [abstract-state-router](https://github.com/TehShrike/abstract-state-router/), a mature router for business software.
 
