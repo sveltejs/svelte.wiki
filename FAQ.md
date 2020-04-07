@@ -41,7 +41,7 @@ There will be a blog post about this eventually, but in the meantime, check out 
 
 ### Is there UI component library?
 
-There are several UI component libraries. Find them under in the [code section](https://svelte-community.netlify.com/code) of the Svelte Community website.
+There are several UI component libraries. Find them under the [code section](https://svelte-community.netlify.com/code) of the Svelte Community website.
 
 ### How do I do testing Svelte apps?
 
