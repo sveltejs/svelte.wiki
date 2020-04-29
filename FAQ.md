@@ -21,15 +21,7 @@ It's always possible! But if you can't access any `.dev` sites, check out [this 
 
 ### How can I get VSCode to syntax-highlight my .svelte files?
 
-Add the following to your VSCode `settings.json`:
-
-```json
-{
-  "files.associations": {
-    "*.svelte": "html"
-  }
-}
-```
+There is an [official VSCode extension for Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode), however it is still in the **beta** testing stage, and not all issues have been ironed out.
 
 ### What about Typescript support?
 
