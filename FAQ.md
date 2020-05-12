@@ -25,7 +25,7 @@ There is an [official VSCode extension for Svelte](https://marketplace.visualstu
 
 ### What about Typescript support?
 
-We have no TS support **yet** but it's very much planned - v3 was partly about laying the foundation for it.  You can track progress in [#1639](https://github.com/sveltejs/svelte/issues/1639).
+You need to install a [community supported preprocessor](https://github.com/sveltejs/integrations#preprocessors) such as [svelte-preprocess](https://github.com/kaisermann/svelte-preprocess). Work is ongoing to improve [IDE support](https://github.com/sveltejs/language-tools) and build [additional CLI tooling](https://github.com/sveltejs/language-tools/issues/68)
 
 ### Does Svelte scale?
 
@@ -66,9 +66,9 @@ The documentation is still available [here](https://v2.svelte.dev/guide).
 
 ## SAPPER
 
-### Why isn't hot module reloading working?
+### How do I do hot module reloading?
 
-Track progress in [#2377](https://github.com/sveltejs/svelte/issues/2377).
+Use the community plugins for [rollup](https://github.com/rixo/rollup-plugin-svelte-hot) and [webpack](https://github.com/rixo/svelte-loader-hot).
 
 ### Why is there a `node_modules` folder in the src folder of a Sapper project?
 
