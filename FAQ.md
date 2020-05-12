@@ -62,13 +62,13 @@ New features aren't being added to it, and bugs will probably only be fixed if t
 
 The documentation is still available [here](https://v2.svelte.dev/guide).
 
----
-
-## SAPPER
-
 ### How do I do hot module reloading?
 
 Use the community plugins for [rollup](https://github.com/rixo/rollup-plugin-svelte-hot) and [webpack](https://github.com/rixo/svelte-loader-hot).
+
+---
+
+## SAPPER
 
 ### Why is there a `node_modules` folder in the src folder of a Sapper project?
 
