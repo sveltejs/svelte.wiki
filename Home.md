@@ -1,1 +1,1 @@
-Check out the [[FAQ]].
+Check out the [Svelte FAQs](https://svelte.dev/faq)
